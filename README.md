@@ -116,4 +116,4 @@ Manual single run (example syntax only):
 
 ## Reproducibility package
 
-https://github.com/TimTsap/cache-capacity-tile-prediction.git
+https://github.com/TimGirilovich/cache-capacity-tile-prediction.git
